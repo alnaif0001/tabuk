@@ -54,3 +54,4 @@
 - [الجولة](https://tabuk.naifalduraywish.com/tour.html): مجسم الأرض من فوق
 - [رحلتك](https://tabuk.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://tabuk.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://tabuk.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
