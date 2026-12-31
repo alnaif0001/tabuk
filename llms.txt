@@ -1,0 +1,56 @@
+# أشياء لا تعرفها عن تبوك
+
+> دليل مستقل عن تبوك في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://tabuk.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [خطة تبوك](https://tabuk.naifalduraywish.com/itinerary.html): المدينة على رجليك، والباقي على البنزين.
+- [الأوقات والأسعار في تبوك](https://tabuk.naifalduraywish.com/hours-prices.html): كتبنا جنب كل رقم من قاله، وجنب الناقص أنه ناقص.
+- [سفينة حقل وطيب اسم: هل الطريق مفتوح؟](https://tabuk.naifalduraywish.com/closed-roads.html): صورتها في كل مكان، وطريقها ما هو في كل يوم.
+- [مطاعم تبوك](https://tabuk.naifalduraywish.com/restaurants.html): طبق المنطقة رز وسمك، والمدينة على ساعتين من البحر.
+- [فطور وكافيهات تبوك](https://tabuk.naifalduraywish.com/breakfast-cafes.html): فول قبل القلعة، وقهوة بعدها.
+- [أفضل وقت لزيارة تبوك](https://tabuk.naifalduraywish.com/best-time.html): منطقة وحدة فيها ثلج في يناير وبحر 31 في أغسطس.
+- [كيف توصل تبوك وتتنقل فيها؟](https://tabuk.naifalduraywish.com/getting-there.html): المنطقة أطول مما تظن، والخريطة تخدع.
+- [ليش سميت تبوك بهذا الاسم؟](https://tabuk.naifalduraywish.com/why-tabuk.html): بلد عُرف بعينه قبل ما يُعرف بأي شي ثاني.
+
+## معالم
+- [قلعة تبوك](https://tabuk.naifalduraywish.com/castle.html): قلعة فيها مسجدان، واحد تحت وواحد مكشوف للسماء.
+- [متحف سكة حديد الحجاز في تبوك](https://tabuk.naifalduraywish.com/hejaz-railway.html): مداخن وقرميد في مدينة صحراء.
+- [مسجد التوبة والجادة في تبوك](https://tabuk.naifalduraywish.com/old-town.html): المسجد أولًا، ثم كبرت البلد من حوله.
+- [وادي الديسة في تبوك](https://tabuk.naifalduraywish.com/wadi-disah.html): ماء يمشي تحت جدار ارتفاعه مئات الأمتار.
+- [صحراء حسمى والشق في تبوك](https://tabuk.naifalduraywish.com/hisma.html): رمل أحمر، وصخر كتب عليه كل من مر.
+- [ثلج جبل اللوز في تبوك](https://tabuk.naifalduraywish.com/jabal-al-lawz.html): ثلج في السعودية، بس ما ينتظرك.
+- [تيماء وبئر هداج](https://tabuk.naifalduraywish.com/tayma.html): بئر صارت مدحًا للكريم: «هداج تيماء».
+- [مغاير شعيب في البدع](https://tabuk.naifalduraywish.com/maghair-shuaib.html): الناس تسميها بيوتًا، وهي قبور.
+- [شواطئ حقل](https://tabuk.naifalduraywish.com/haql.html): بحر غامق من أول خطوات، لأن القاع ينزل بسرعة.
+- [ضباء](https://tabuk.naifalduraywish.com/duba.html): تزور قلعة، وفي جدرانها حجر قلعة ثانية.
+- [الوجه القديمة](https://tabuk.naifalduraywish.com/al-wajh.html): بلدة جالسة على تل، وكل شباك فيها يطالع البحر.
+- [جزر أملج](https://tabuk.naifalduraywish.com/umluj-islands.html): نحو 100 جزيرة، وما في واحدة منها دكان.
+- [أملج مع العيال](https://tabuk.naifalduraywish.com/umluj.html): بلدة تصحى على السمك وتسهر على سوق.
+
+## فصول الدليل
+- [الرئيسية](https://tabuk.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن تبوك](https://tabuk.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم تبوك](https://tabuk.naifalduraywish.com/landmarks.html): 34 معلمًا وحال كل واحد
+- [قبل ما تجي](https://tabuk.naifalduraywish.com/before.html): 11 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://tabuk.naifalduraywish.com/eat.html): 57 مكانًا للأكل والقهوة
+- [السفرة](https://tabuk.naifalduraywish.com/food.html): 15 صنفًا ومتى تؤكل
+- [الأرض والأثر](https://tabuk.naifalduraywish.com/history.html): الصدع والصخر والنقوش
+- [من الجبل إلى القاع](https://tabuk.naifalduraywish.com/nature.html): الوعل والأطوم والمرجان
+- [الجديد والفعاليات](https://tabuk.naifalduraywish.com/new.html): وش فتح ووش توقف
+- [تبوك بالأرقام](https://tabuk.naifalduraywish.com/numbers.html): 13 رقمًا بمصادرها
+- [الصنعة والعادات](https://tabuk.naifalduraywish.com/people.html): الدحة والسدو والسنبوك
+- [وش تاخذ معك](https://tabuk.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [المسارات](https://tabuk.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://tabuk.naifalduraywish.com/secrets.html): 26 معلومة قصيرة
+- [المجتمع](https://tabuk.naifalduraywish.com/society.html): الزراعة والبحر والأدب والكرة
+- [الحكاية](https://tabuk.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة](https://tabuk.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://tabuk.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://tabuk.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

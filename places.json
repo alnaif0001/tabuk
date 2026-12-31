@@ -1,0 +1,813 @@
+{
+ "city": "تبوك",
+ "updated": "2026-12-31",
+ "source": "https://tabuk.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "tabuk-castle",
+   "name": "قلعة تبوك وعين السكر",
+   "area": "وسط تبوك القديمة",
+   "about": "قلعة فيها مسجدان، وجنبها أقدم عين في تبوك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9",
+   "page": "https://tabuk.naifalduraywish.com/castle.html",
+   "note": "متحف. دليل سفر نُشر في أبريل 2026 يكتب من 9 صباحًا إلى 7 مساءً والدخول مجاني، ولم نجد صفحة رسمية تؤكد الساعات."
+  },
+  {
+   "id": "hejaz-station",
+   "name": "محطة تبوك ومتحف سكة حديد الحجاز",
+   "area": "وسط مدينة تبوك",
+   "about": "محطة وصلها أول قطار سنة 1906",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%B3%D9%83%D8%A9%20%D8%AD%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/hejaz-railway.html",
+   "note": "متحف، ودليل سفر نُشر في أبريل 2026 يكتب أن الدخول مجاني. لم نجد ساعات معلنة ولا صفحة رسمية حديثة."
+  },
+  {
+   "id": "disah",
+   "name": "وادي الديسة",
+   "area": "جنوب غرب تبوك بنحو 200 كم",
+   "about": "جدول ماء ونخل بين جدران ارتفاعها 500 متر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%AF%D9%8A%D8%B3%D8%A9",
+   "page": "https://tabuk.naifalduraywish.com/wadi-disah.html",
+   "note": "داخل محمية الأمير محمد بن سلمان الملكية. دليل سفر في أبريل 2026 يذكره مفتوحًا بلا رسوم مذكورة، ولم نجد صفحة رسمية تؤكد شروط الدخول. وفي 2018 أُعلن مشروع لتطوير الوادي ولم نجد ما يقول إنه اكتمل."
+  },
+  {
+   "id": "haddaj",
+   "name": "بئر هداج",
+   "area": "وسط تيماء القديمة",
+   "about": "بئر يشرب منها 100 جمل في وقت واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A6%D8%B1%20%D9%87%D8%AF%D8%A7%D8%AC%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/tayma.html",
+   "note": "ساحة مكشوفة حولها سياج حديد، وتستقبل الزوار بحسب جريدة الرياض في يونيو 2026. لم نجد ساعات معلنة."
+  },
+  {
+   "id": "maghair-shuaib",
+   "name": "مغاير شعيب",
+   "area": "البدع، الضفة الغربية لوادي عفال",
+   "about": "مقابر نبطية تشبه البتراء وتحتها بلدة مدفونة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%BA%D8%A7%D9%8A%D8%B1%20%D8%B4%D8%B9%D9%8A%D8%A8%20%D8%A7%D9%84%D8%A8%D8%AF%D8%B9",
+   "page": "https://tabuk.naifalduraywish.com/maghair-shuaib.html",
+   "note": "مفتوح بدون رسوم بحسب دليل سفر في أبريل 2026، ولم نجد ساعات رسمية منشورة. الموقع مسوّر.",
+   "geo": [
+    28.4885,
+    34.9988
+   ]
+  },
+  {
+   "id": "lawz",
+   "name": "جبل اللوز",
+   "area": "شمال غرب تبوك بنحو 200 كم",
+   "about": "ثلج في الشتاء ورسوم أقدم من الكتابة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D9%84%D9%88%D8%B2",
+   "page": "https://tabuk.naifalduraywish.com/jabal-al-lawz.html",
+   "note": "داخل حدود نيوم. دليل سفر في أبريل 2026 يكتب أن الطريق المعبد مفتوح إلى نحو 2,100 م والقمة ممنوعة، ولم نجد جهة رسمية تؤكد."
+  },
+  {
+   "id": "hisma",
+   "name": "صحراء حسمى",
+   "area": "شمال غرب تبوك",
+   "about": "رمل أحمر وخط عربي سماه العلماء على اسمها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D9%84%20%D8%AD%D8%B3%D9%85%D9%89%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/hisma.html",
+   "note": "مطل حسمى يستقبل الناس بحسب سبق في فبراير 2026. جزء كبير منها داخل حدود نيوم، فقد تلقى طرقًا مقفولة."
+  },
+  {
+   "id": "wajh",
+   "name": "الوجه القديمة وقلعة السوق",
+   "area": "الوجه، على التل فوق الميناء",
+   "about": "رواشين تطل على البحر وفنار من 1292هـ",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%88%D8%AC%D9%87",
+   "page": "https://tabuk.naifalduraywish.com/al-wajh.html",
+   "note": "البلدة شوارعها مفتوحة، ولم نجد ساعات منشورة لدخول القلعة.",
+   "geo": [
+    26.2273,
+    36.4587
+   ]
+  },
+  {
+   "id": "umluj-islands",
+   "name": "جزر أملج",
+   "area": "قبالة ساحل أملج",
+   "about": "نحو 100 جزيرة وفي وسطها جبل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/umluj-islands.html",
+   "note": "الرحلات إلى جبل حسان تطلع كل يوم بحسب دليل سفر في أبريل 2026."
+  },
+  {
+   "id": "hamra-wall",
+   "name": "قصر الحمراء وسور تيماء",
+   "area": "شمال تيماء، على حافة السبخة",
+   "about": "سور أطول من 15 كم وعمره أكثر من 3 آلاف سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AD%D9%85%D8%B1%D8%A7%D8%A1%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/tayma.html",
+   "note": "لم نجد ساعات ولا إعلانًا حديثًا عن فتحه. قصر الرضم كان ضمن جولات الهيئة الملكية لمحافظة العلا في أكتوبر 2023."
+  },
+  {
+   "id": "ibn-rumman",
+   "name": "قصر ابن رمان وسوق الناجم",
+   "area": "تيماء القديمة، قرب بئر هداج",
+   "about": "بيت يقفل بابه ويكتفي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D8%A8%D9%86%20%D8%B1%D9%85%D8%A7%D9%86%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/tayma.html",
+   "note": "رُمم وأُعلن تنشيطه للزوار في نوفمبر 2022، وكان ضمن فعاليات أكتوبر 2023. لم نجد ساعات معلنة."
+  },
+  {
+   "id": "duba-castle",
+   "name": "قلعة الملك عبدالعزيز في ضباء",
+   "area": "أعلى نقطة في بلدة ضباء القديمة",
+   "about": "حجرها جاء بالقوارب من قلعة أقدم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%B6%D8%A8%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/duba.html",
+   "note": "رُممت، ولم نجد ساعات زيارة منشورة.",
+   "geo": [
+    27.3484,
+    35.6949
+   ]
+  },
+  {
+   "id": "shaq",
+   "name": "الشق وجبال شقري",
+   "area": "غرب تبوك بنحو 60 كم",
+   "about": "الأرض تنشق فجأة وأنت ماشي على مستوي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D9%82%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/hisma.html",
+   "note": "موقع طبيعي، ولم نجد خدمات معلنة. آخر وصف له من واس في سبتمبر 2025."
+  },
+  {
+   "id": "maqna",
+   "name": "مقنا وعيون موسى",
+   "area": "ساحل خليج العقبة، غرب البدع",
+   "about": "الماء يطلع من ثقوب في الرمل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%86%D8%A7",
+   "page": "https://tabuk.naifalduraywish.com/maghair-shuaib.html",
+   "note": "ذكرها دليل سفر في أبريل 2026 ضمن الأماكن المفتوحة على طريق الساحل. وفي المنطقة مشاريع لنيوم، ولم نجد إعلانًا رسميًا عن حال الشاطئ."
+  },
+  {
+   "id": "tawbah",
+   "name": "مسجد التوبة",
+   "area": "وسط تبوك القديمة، قرب القلعة",
+   "about": "المسجد الذي كبرت حوله تبوك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/old-town.html",
+   "note": "مسجد عامر، يفتح للصلوات."
+  },
+  {
+   "id": "jadda",
+   "name": "الجادة وسوق الطواحين",
+   "area": "وسط تبوك، جنب مسجد التوبة والقلعة",
+   "about": "شداد ناقة وبيت شعر وأقط في سوق واحد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D9%81%D9%87%D8%AF%20%D8%A8%D9%86%20%D8%B3%D9%84%D8%B7%D8%A7%D9%86%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/old-town.html",
+   "note": "محلات تجارية بساعاتها المعتادة. وصف الجادة من واس في يوليو 2026، ووصف سوق الطواحين من 2020."
+  },
+  {
+   "id": "umluj-town",
+   "name": "سوق الليل والحوراء",
+   "area": "وسط أملج، والحوراء شمالها بنحو 10 كم",
+   "about": "سوق كان يشتغل على ضوء الفوانيس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%84%D9%8A%D9%84%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/umluj.html",
+   "note": "السوق في وسط البلد. موقع الحوراء مسوّر ولم نجد ترتيبًا معلنًا لدخوله.",
+   "geo": [
+    25.0265,
+    37.2634
+   ]
+  },
+  {
+   "id": "daqm",
+   "name": "شاطئ الدقم",
+   "area": "أملج",
+   "about": "نخل على البحر وبعده مقاهٍ",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%A7%D9%84%D8%AF%D9%82%D9%85%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/umluj.html",
+   "note": "مفتوح طول اليوم بحسب تقرير في أغسطس 2026، والبلدية جهزته لإجازة الخريف في نوفمبر 2026."
+  },
+  {
+   "id": "haql",
+   "name": "شواطئ حقل",
+   "area": "أقصى شمال غرب المملكة، على خليج العقبة",
+   "about": "هنا يبدأ طريق الحج المصري في المملكة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%AD%D9%82%D9%84",
+   "page": "https://tabuk.naifalduraywish.com/haql.html",
+   "note": "الكورنيش والمتنزهات مفتوحة للناس بحسب تقارير 2023 و2024. الساحل جنوب المدينة قد يكون مقفلًا بسبب مشاريع نيوم."
+  },
+  {
+   "id": "muwaylih",
+   "name": "قلعة المويلح",
+   "area": "قرية المويلح، شمال ضباء",
+   "about": "ضلعها أطول من ملعب كرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D9%8A%D9%84%D8%AD",
+   "page": "https://tabuk.naifalduraywish.com/duba.html",
+   "note": "لم نجد ساعات زيارة منشورة. وقربها مشاريع نيوم، فاسأل عن الطريق.",
+   "geo": [
+    27.6809,
+    35.4806
+   ]
+  },
+  {
+   "id": "zuraib",
+   "name": "قلعة الزريب",
+   "area": "وادي الزريب، شرق الوجه",
+   "about": "الحاج يترك زاده فيها ويرجع يأخذه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B2%D8%B1%D9%8A%D8%A8%20%D8%A7%D9%84%D9%88%D8%AC%D9%87",
+   "page": "https://tabuk.naifalduraywish.com/al-wajh.html",
+   "note": "لم نجد ساعات زيارة منشورة."
+  },
+  {
+   "id": "azlam",
+   "name": "قلعة الأزلم",
+   "area": "جنوب ضباء، على خط الساحل",
+   "about": "محطة مشهورة بأسوأ ماء في الطريق",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B2%D9%84%D9%85%20%D8%B6%D8%A8%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/duba.html",
+   "note": "لم نجد ساعات زيارة منشورة.",
+   "geo": [
+    27.0397,
+    36.0194
+   ]
+  },
+  {
+   "id": "muazzam",
+   "name": "قلعة المعظم وأخواتها",
+   "area": "جنوب شرق تبوك، على طريق الحج الشامي",
+   "about": "بركة حُفرت قبل القلعة بأربعة قرون",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%B8%D9%85%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/hejaz-railway.html",
+   "note": "موقع في البر. لم نجد ساعات ولا خبرًا حديثًا عن حالته، وفي 2012 ذكرت الوطن أن قلاع المنطقة مسورة ولكل قلعة حارس."
+  },
+  {
+   "id": "bir-saidni",
+   "name": "بئر السعيدني والملقطة",
+   "area": "البدع، الضفة الشرقية لوادي عفال",
+   "about": "تنزل لها بدرج منحوت في الصخر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A6%D8%B1%20%D8%A7%D9%84%D8%B3%D8%B9%D9%8A%D8%AF%D9%86%D9%8A%20%D8%A7%D9%84%D8%A8%D8%AF%D8%B9",
+   "page": "https://tabuk.naifalduraywish.com/maghair-shuaib.html"
+  },
+  {
+   "id": "alaqan",
+   "name": "علقان",
+   "area": "جنوب شرق حقل بنحو 66 كم",
+   "about": "قرية ثلج اسمها من العلق في بئرها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%84%D9%82%D8%A7%D9%86",
+   "page": "https://tabuk.naifalduraywish.com/jabal-al-lawz.html",
+   "note": "مركز مسكون وطريقه عام. لم نجد معلومات حديثة عن حالة البيوت القديمة."
+  },
+  {
+   "id": "aynunah",
+   "name": "عينونة",
+   "area": "شمال ضباء، قرب شرما",
+   "about": "ميناء كان يجمع الضرائب للأنباط",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/duba.html",
+   "note": "لم نجد ترتيبًا معلنًا لزيارة الموقع في 2025 أو 2026."
+  },
+  {
+   "id": "qurayyah",
+   "name": "القرية",
+   "area": "شمال غرب تبوك بنحو 76 كم",
+   "about": "مصنع فخار صدّر إلى الشام ومصر",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/hisma.html",
+   "note": "موقع أثري تعمل فيه بعثات، ولم نجد إعلانًا عن فتحه للزوار."
+  },
+  {
+   "id": "ruwafa",
+   "name": "معبد روافة",
+   "area": "صحراء حسمى، جنوب غرب تبوك بنحو 115 كم",
+   "about": "معبد عليه اسما إمبراطورين رومانيين",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/closed-roads.html",
+   "note": "موقع بعيد في البر، ولم نجد معلومات حديثة عن زيارته."
+  },
+  {
+   "id": "ramses",
+   "name": "نقش رمسيس الثالث",
+   "area": "الزيدانية، شمال غرب تيماء",
+   "about": "توقيع فرعون على صخرة في برّ تيماء",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/tayma.html",
+   "note": "صخرة في البر، ولم نجد ما يقول إنها مهيأة للزيارة."
+  },
+  {
+   "id": "masyoun",
+   "name": "مصيون",
+   "area": "شمال غرب مدينة تبوك",
+   "about": "بيوت حجر عمرها 11 ألف سنة",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/hisma.html",
+   "note": "موقع حفريات، ولم نجد أنه مفتوح للزيارة."
+  },
+  {
+   "id": "red-sea-islands",
+   "name": "جزر البحر الأحمر: شورى وشيبارة وأمهات",
+   "area": "بين أملج والوجه",
+   "about": "جزر منتجعات توصلها بجسر أو قارب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B2%D8%B1%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1%3A%20%D8%B4%D9%88%D8%B1%D9%89%20%D9%88%D8%B4%D9%8A%D8%A8%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A3%D9%85%D9%87%D8%A7%D8%AA%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/umluj-islands.html",
+   "note": "للنزلاء وأصحاب الحجوزات. لم نجد سياسة منشورة لزيارة اليوم الواحد بدون حجز. أرقام ديسمبر 2026."
+  },
+  {
+   "id": "tayyib-ism",
+   "name": "وادي طيب اسم",
+   "area": "شمال مقنا، على خليج العقبة",
+   "about": "شق في الجبل آخره بحر",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/closed-roads.html",
+   "note": "الغالب أنه مقفل. دليل سفر كتب في أبريل 2026 أن نيوم أغلقته أمام الزوار وأن الطريق مسدود، وذكر في صفحة ثانية أنه يفتح ويقفل ويحتاج تصريحًا. لم نجد إعلانًا رسميًا."
+  },
+  {
+   "id": "georgios-g",
+   "name": "سفينة حقل الغارقة",
+   "area": "ساحل بئر الماشي، جنوب حقل",
+   "about": "سفينة طحين احترقت وبقي هيكلها",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/closed-roads.html",
+   "note": "آخر ما وجدناه أن الوصول مقفل. زائر كتب في أغسطس 2024 أن السفينة باقية وأنه وقف على الشاطئ ومُنع من الاقتراب، ثم نقل دليل سفر في أبريل 2026 أن الشاطئ أُغلق والطريق مسدود بسبب مشاريع نيوم. لم نجد إعلانًا رسميًا."
+  },
+  {
+   "id": "catalina",
+   "name": "طائرة كاتالينا البرمائية",
+   "area": "رأس الشيخ حميد، عند فم خليج العقبة",
+   "about": "يخت طائر نام على الشاطئ من 1960",
+   "map": null,
+   "page": "https://tabuk.naifalduraywish.com/closed-roads.html",
+   "note": "من مايو 2024 صار الوصول أصعب بسبب مشاريع نيوم، وحولها سياج، بحسب زائر كتب في سبتمبر 2024. وكتب آخرون أن الطريق المفتوح من الشرق عن طريق قيال فقط، وبدون تاريخ. ما وجدنا شيئًا عن حالها في 2026."
+  },
+  {
+   "id": "c-qarya",
+   "name": "القرية التراثية",
+   "area": "طريق الملك خالد، الفيصلية الشمالية",
+   "about": "قطع قديمة وصور معلقة على الجدران، وأعمدة بيضاء تفصل الجلسات، ومن يحب القعدة الأرضية يلقاها. الطلب يدور على المندي والمظبي والكبسة، وعندهم أطباق من لحم الجمل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-fatima",
+   "name": "فاطمة الشعبي",
+   "area": "تبوك",
+   "about": "مكان صغير بطابع تراثي، والقائمة أكلات شعبية وأصناف جنوبية تقليدية. الزحمة عليه دايمة والمواقف حوله قليلة، فامشِ له بدري.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-qurmoshi",
+   "name": "القرموشي",
+   "area": "طريق الأمير سلطان بن عبدالعزيز، العليا",
+   "about": "فطور شعبي من أوله لآخره: فول وعدس ومطبق، ومعصوب يخلطون فيه الخبز بالموز والزبدة والعسل. المكان بسيط ومرتب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D9%85%D9%88%D8%B4%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-mirzam-tayma",
+   "name": "مرزام",
+   "area": "وسط تيماء",
+   "about": "مطعم في قلب تيماء يطل على بئر هداج، ويقدم الطبخ السعودي التقليدي. فيه جلسات خارجية، وزائرة كتبت أنه جوهرة في تيماء ونصحت به لمن يزور البلدة القديمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D8%B2%D8%A7%D9%85%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1%20Mirzam%20Tayma",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-twaheen",
+   "name": "سوق الطواحين",
+   "area": "وسط تبوك",
+   "about": "سوق شعبي مزحوم تلقى فيه المساند والسدو وشداد الإبل قبل ما تلقى الهدايا الجاهزة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%AD%D9%8A%D9%86%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-jadda",
+   "name": "سوق الجادة",
+   "area": "جادة الأمير فهد بن سلطان، وسط البلد",
+   "about": "أكثر من 320 محل جنب مسجد التوبة والقلعة وعين السكر، وبعضها يشتغل من أجيال. بينها مطاعم ومقاهي، فخلّها محطة أكل بعد زيارة القلعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AC%D8%A7%D8%AF%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-umluj-haraj",
+   "name": "حراج السمك في أملج",
+   "area": "أملج",
+   "about": "مزاد السمك يبدأ بعد صلاة الفجر ويخلص الساعة 8 الصبح، فاللي يصحى متأخر ما يلقى إلا الحكاية. ينباع فيه الهامور والناجل والشعور والبياض والحريد من صيد الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "من بعد الفجر إلى 8 صباحًا حسب واس في يناير 2025"
+  },
+  {
+   "id": "r-seajan-duba",
+   "name": "مطعم السيجان للمأكولات البحرية",
+   "area": "خليج ضباء، مقابل البلدة القديمة",
+   "about": "مطعم سمك على خليج ضباء عند الميناء، والبلدة القديمة في الجهة المقابلة منه. تطلب عنده شوربة البحر بالجمبري والحبار، ومن السمك الشعور والربيان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B3%D9%8A%D8%AC%D8%A7%D9%86%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%B6%D8%A8%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من أبريل 2025، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-mansaf-akthar",
+   "name": "منسف وأكثر",
+   "area": "تبوك",
+   "about": "الأردن قريب من تبوك، وهذا المطعم يقدم منسفه باللحم أو بالدجاج مع أطباق عربية ثانية. اللي جربوه يذكرون كثرة اللحم ونظافة المكان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D9%86%D8%B3%D9%81%20%D9%88%D8%A3%D9%83%D8%AB%D8%B1%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-heat-shot",
+   "name": "هيت شوت",
+   "area": "ساحل الوجه",
+   "about": "مقهى من دورين بواجهة بيضاء وطاولات خشب، وسطحه يطل على البحر الأحمر وفيه نار تدفّي الجلسة في ليالي الشتاء. جرّب عنده بودينغ التمر بالبيكان والدانيش بالسبانخ والجبن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Heat%20Shot%20%D8%A7%D9%84%D9%88%D8%AC%D9%87",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-crazy",
+   "name": "كريزي كوفي",
+   "area": "طريق الملك فهد، حي السلام",
+   "about": "من أقدم مقاهي تبوك، وقائمته قهوة وحلا بسعر معقول. جوه هادي ويصلح لقعدة طويلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%B1%D9%8A%D8%B2%D9%8A%20%D9%83%D9%88%D9%81%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من أكتوبر 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-ain-sukkar",
+   "name": "عين سكر",
+   "area": "الفيصلية الجنوبية",
+   "about": "فطور وغداء على الطريقة الشامية: شكشوكة بالعسل وفتة ورق عنب وشيش برك. حركته كثيرة طول اليوم، ومعه معجنات وعصير طازج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B9%D9%8A%D9%86%20%D8%B3%D9%83%D8%B1%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-jandofly",
+   "name": "جندوفلي",
+   "area": "طريق الملك عبدالعزيز، العليا",
+   "about": "صالته بسيطة والشغل كله في السمك المشوي والصيادية ورز الروبيان. مكان مناسب لمن وده ببحر المنطقة وهو باقي في المدينة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AC%D9%86%D8%AF%D9%88%D9%81%D9%84%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-qutayshat",
+   "name": "القطيشات",
+   "area": "الفيصلية الجنوبية، طريق الملك سعود",
+   "about": "مطعم ومخبز قديم له جمهوره في تبوك، يجمع المشاوي والإدامات مع الفطاير والبقلاوة التركية. صالته واسعة وتناسب العوائل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D8%B4%D8%A7%D8%AA%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-reef-ragheef",
+   "name": "ريف ورغيف",
+   "area": "شارع خالد السديري، الورود",
+   "about": "سفرته شامية: فطاير ومعجنات، ومعها أكلات بحرية. جلساته مرتبة وجوه دافئ، وزواره يقولون إن سعره أعلى من غيره بشوي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B1%D9%8A%D9%81%20%D9%88%D8%B1%D8%BA%D9%8A%D9%81%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-jal",
+   "name": "الجال للمأكولات البحرية",
+   "area": "تبوك",
+   "about": "سمك ومشاوي في صالة واسعة ومرتبة. آراء الزوار تتكرر على طزاجة السمك وكفاية الكمية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%AC%D8%A7%D9%84%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-diwan-hashi",
+   "name": "ديوان الحاشي",
+   "area": "طريق الأمير سلطان بن عبدالعزيز، العليا",
+   "about": "لحم الحاشي هو الأساس هنا، ومعه الكبسة والمضغوط. كمياته كبيرة وتكفي قعدة جماعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AF%D9%8A%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%AD%D8%A7%D8%B4%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-coffee-address",
+   "name": "عنوان القهوة",
+   "area": "مروج الأمير",
+   "about": "جلساته الداخلية أغلبها فوق وتطل على مكان تحضير القهوة، وفي الشتاء يدفون الجلسات الخارجية. مع القهوة حلا ومعجنات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-lavilla",
+   "name": "لافيلا",
+   "area": "الفيصلية الجنوبية",
+   "about": "جلساته الخارجية على مسبح، ويجي في بعض الأدلة باسم المطعم السياحي. فطوره من أكثر ما يمدحه الزوار، ومعه المشاوي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D8%A7%D9%81%D9%8A%D9%84%D8%A7%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-warda-dimashq",
+   "name": "وردة دمشق",
+   "area": "طريق الملك خالد، الصالحية",
+   "about": "سفرة سورية من المقبلات الباردة إلى مشكل المشاوي، ومعها جلسات أرضية. الزوار راضين عن طزاجة المشاوي ويلاحظون إن الكمية قليلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D8%B1%D8%AF%D8%A9%20%D8%AF%D9%85%D8%B4%D9%82%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-qasr-abha",
+   "name": "قصر أبها",
+   "area": "تبوك",
+   "about": "من أقدم محلات المندي في تبوك حسب دليل المسافرون. الطلب عليه مندي لحم ومظبي وشواية، والكمية كبيرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D8%B5%D8%B1%20%D8%A3%D8%A8%D9%87%D8%A7%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-aladh-maqluba",
+   "name": "ألذ مقلوبة",
+   "area": "طريق الملك فهد، العليا",
+   "about": "المقلوبة طبقه اللي سمّى المحل عليه، ومعها لحم الحاشي وأكلات شرقية. تقييمه 4.2 من 5 من أكثر من 3400 زائر، ويذكرون كبر الحصة وارتفاع السعر بشوي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D9%84%D8%B0%20%D9%85%D9%82%D9%84%D9%88%D8%A8%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-alfi",
+   "name": "مشويات الألفي",
+   "area": "أجنادين، العزيزية القديمة",
+   "about": "مشاوي على الفحم بنفس مصري، ومعها طواجن وأكلات شعبية من مصر. عنده جلسات أرضية، وطاولاته صغيرة والزحمة عليه دايمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B4%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A3%D9%84%D9%81%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من أغسطس 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-meshraq",
+   "name": "مشراق",
+   "area": "تبوك",
+   "about": "فطور شرقي وأطباق عربية في صالة هادئة لها إطلالة على الخارج. ازدحامه معروف وطاولاته صغيرة، فلا تجيه بمجموعة كبيرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B4%D8%B1%D8%A7%D9%82%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-bustan",
+   "name": "البستان",
+   "area": "تبوك",
+   "about": "من المطاعم القديمة في المدينة، ومنيوه طويل: مشاوي وأسماك ومحاشي ومعجنات. يناسب عائلة كل واحد فيها يبي شيء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-bu-hatab",
+   "name": "بو حطب",
+   "area": "شارع ابن رواج",
+   "about": "دجاج على الفحم ورز، وهذا اللي يجي الناس عشانه. تقييمه 4.5 من 5 من أكثر من 7600 زائر، وآراء خريف 2026 تمدح الطعم والسعر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%88%20%D8%AD%D8%B7%D8%A8%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-asalah",
+   "name": "ضيوف الأصالة",
+   "area": "العليا",
+   "about": "مطعم ومطبخ يجمع الأكلات المحلية مع الشرق أوسطية، وله قسم للعوائل. الزوار يمدحون طريقة التقديم، وبعضهم يقول السعر مرتفع والنظافة تحتاج عناية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B6%D9%8A%D9%88%D9%81%20%D8%A7%D9%84%D8%A3%D8%B5%D8%A7%D9%84%D8%A9%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-basha",
+   "name": "الباشا",
+   "area": "شارع المطاعم، العليا",
+   "about": "شارعه نفسه اسمه شارع المطاعم، وهو من أبرز محلات الشوي في المدينة: لحم ودجاج وسمك. صالته واسعة وجلساته مرتبة، والخدمة تاخذ وقتها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من يوليو 2024، فتأكد أنه يعمل."
+  },
+  {
+   "id": "c-tabaq-samak",
+   "name": "طبق سمك",
+   "area": "طريق عمر بن الخطاب",
+   "about": "الزوار يذكرون السمك والروبيان المقلي وسمك الليمون أكثر من غيرها. بعضهم انتظر طلبه طويل، فلا تجيه وأنت مستعجل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B7%D8%A8%D9%82%20%D8%B3%D9%85%D9%83%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-durrat-reef",
+   "name": "درة الريف",
+   "area": "شارع الثلاثين",
+   "about": "خبز حبة كاملة وفطاير بر، وهذي أكثر أصناف يذكرها زباينه في آخر المراجعات. مناسب تاخذ منه زوادة قبل الطلعة للبر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AE%D8%A8%D8%B2%20%D8%AF%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-toud",
+   "name": "طود",
+   "area": "شارع الخوارزمي",
+   "about": "قهوة مختصة وجلسات خارجية، ومن حبوبها كوستاريكي يقدمونه كصنف فاخر. المكان دافئ، والآراء في الحلا متفاوتة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%B7%D9%88%D8%AF%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-qorth",
+   "name": "قورث",
+   "area": "تبوك",
+   "about": "مقهى الأدباء في تبوك: أخذ المركز الأول في أول نسختين من مبادرة الشريك الأدبي، ورجع في الخامسة بالمركز الثالث. إذا يهمك الشعر والكتب، شف جدول أمسياته قبل لا تروح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%82%D9%88%D8%B1%D8%AB%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-thaqafi",
+   "name": "المقهى الثقافي",
+   "area": "تبوك",
+   "about": "أمسيات شعر وحوار ينظمها الشريك الأدبي في تبوك، منها «مرافئ الأدب» في يناير 2025. يجتمع فيها كتّاب وشعراء، وفي الأمسية يقرأ الحضور قصايد قديمة وحديثة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%82%D9%87%D9%89%20%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A%20%D8%AA%D8%A8%D9%88%D9%83",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من نوفمبر 2025، فتأكد أنه يعمل."
+  },
+  {
+   "id": "r-dhuyuf-haql",
+   "name": "مطعم ومطبخ ضيوف الأصالة",
+   "area": "طريق الملك سعود، حقل",
+   "about": "مطبخ سعودي على طريق الملك سعود في حقل، والمندي والدجاج واللحم هي أكثر ما يتكرر في كلام زواره. أحدهم كتب في خريف 2026 أنها أحسن تجربة له مع الأكل السعودي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A8%D8%AE%20%D8%B6%D9%8A%D9%88%D9%81%20%D8%A7%D9%84%D8%A3%D8%B5%D8%A7%D9%84%D8%A9%20%D8%AD%D9%82%D9%84",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-mina-haql",
+   "name": "مطاعم اسماك المينا",
+   "area": "حقل",
+   "about": "مطعم سمك في حقل، والكلام عنه يدور حول السمك المقلي والجمبري والمشويات البحرية. الآراء عليه متفاوتة رغم كثرتها، فاطلب الأصناف البسيطة أول مرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D8%A7%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%20%D8%AD%D9%82%D9%84",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-turathiya-tayma",
+   "name": "مطاعم ومطابخ تيماء التراثية",
+   "area": "طريق الأمير سلطان، تيماء",
+   "about": "مطعم ومطبخ يحمل اسم التراث في تيماء، ومعروف بالمندي واللحم والدجاج. من أكثر أماكن الأكل تقييمًا في البلدة، ومدخله مهيأ للكراسي المتحركة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-oldtown-tayma",
+   "name": "اولد تاون كافيه",
+   "area": "تيماء",
+   "about": "قهوة مختصة بجلسة خارجية، والكورتادو واللاتيه أشهر ما يطلب فيها مع التشيز كيك وموس الشوكولاتة. الدليل الذي رجعنا له يضعها الأولى بين مقاهي تيماء.",
+   "map": "https://www.google.com/maps/search/?api=1&query=OLD%20TOWN%20COFFEE%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-zaeem-umluj",
+   "name": "مطاعم زعيم الاسماك",
+   "area": "أملج",
+   "about": "السمك فيه طازج ومعه مقبلات يمدحها الزوار، وتختار بين جلسة على الأرض أو على الطاولات، وفيه قسم للعوائل. الأسعار معقولة حسب من جربه، وأبرز ملاحظة عندهم على النظافة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D8%B2%D8%B9%D9%8A%D9%85%20%D8%A7%D9%84%D8%A7%D8%B3%D9%85%D8%A7%D9%83%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-island-umluj",
+   "name": "مطعم وكوفي ايلاند",
+   "area": "أملج",
+   "about": "مطعم ومقهى في مكان واحد يطل على البحر، وأكله أطباق عربية معروفة. من كتبوا عنه ذكروا أن الكمية تشبع والسعر مناسب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=ILand%20Restaurant%20%26%20Cafe%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-nasim-umluj",
+   "name": "مطعم نسيم الحياة",
+   "area": "أملج",
+   "about": "أكل بحري على الطريقة المصرية، وأحد الزوار مدح إطلالته على البحر. واللي كتبوا عنه في 2026 مدحوا الأكل نفسه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%86%D8%B3%D9%8A%D9%85%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-mina-wajh",
+   "name": "مطعم أسماك المينا الوجه",
+   "area": "الوجه",
+   "about": "مطعم سمك في الوجه فيه جلسات خارجية، ويكثر في تقييماته ذكر الجمبري المشوي والسمك المقلي والشوربة. كتب عنه زائر في أواخر 2026 أن السمك طازج لكنه غالي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mina%20Fish%20Restaurant%20Al%20Wajh",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-sarab-dunes",
+   "name": "السراب",
+   "area": "منتجع سيكس سينسز الكثبان الجنوبية، البحر الأحمر",
+   "about": "عشاء على شرفة مفتوحة فوق الكثبان وقت الغروب، ومعه عزف عود حي. القائمة أكل سعودي بصياغة جديدة: مطبق بطماطم مخمرة، ومندي بخد البقر بدل الخروف، وسمك البحر الأحمر بصوص الزعفران.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Sarab%20Six%20Senses%20Southern%20Dunes",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "داخل منتجع، ولم نجد نصًا يقول إنه يستقبل غير النزلاء، فاتصل قبل الطريق"
+  },
+  {
+   "id": "r-tabrah-nujuma",
+   "name": "تبرة",
+   "area": "منتجع نجومة، جزر البحر الأحمر",
+   "about": "مطعم أسماك للعشاء في منتجع نجومة، وفكرته مأخوذة من تقاليد الصيد في السعودية. يطلب لباسًا رسميًا، وعشاؤه من الاثنين إلى السبت.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tabrah%20Nujuma%20Ritz-Carlton%20Reserve",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "داخل منتجع، وصفحته لا تقول هل يستقبل غير النزلاء، فاتصل قبل الطريق"
+  },
+  {
+   "id": "r-mina-duba",
+   "name": "مطعم أسماك الميناء ضباء",
+   "area": "ضباء",
+   "about": "السمك معروض قدامك، والطبخ على الطريقة المصرية، وعنده أقسام للعوائل. يزدحم وقت الوجبات، فتعال أبدر شوي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D8%B6%D8%A8%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من أبريل 2025، فتأكد أنه يعمل."
+  },
+  {
+   "id": "r-ghamra-haql",
+   "name": "غَمرة كوب",
+   "area": "طريق الملك عبدالله، حي الظاهرة، حقل",
+   "about": "مقهى قهوة مختصة هادي، يقدم الإسبريسو ومعه موية فوارة. فيه تيراميسو وموس شوكولاتة وكراسي للصغار، فيصلح وقفة قبل النزول للبحر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%81%D9%8A%20%D8%BA%D9%85%D8%B1%D8%A9%20%D9%83%D9%88%D8%A8%20%D8%AD%D9%82%D9%84",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-breakfast-umluj",
+   "name": "مطعم وقت الفطور",
+   "area": "ساحل أملج",
+   "about": "فطور شرقي على ساحل البحر الأحمر، بجلسات داخل وبرا. الزوار يمدحون ترتيبه ونظافته، ويناسب من عنده رحلة بحر الصبح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%82%D8%AA%20%D8%A7%D9%84%D9%81%D8%B7%D9%88%D8%B1%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-ahazeej-umluj",
+   "name": "مقهى أهازيج",
+   "area": "أملج",
+   "about": "قهوة عربية ومشروبات ساخنة وحلا، والبخور يستقبلك من الباب حسب من زاره. جوه هادي ويناسب العوائل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%A3%D9%87%D8%A7%D8%B2%D9%8A%D8%AC%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-zahra-tayma",
+   "name": "مطعم زهرة تيماء",
+   "area": "طريق الأمير سلطان، تيماء",
+   "about": "رز ومقبلات ودجاج مشوي، ومكوناته من مزارع المنطقة حسب من كتب عنه. تقدر تجلس على الأرض جلسة عربية أو على الكراسي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B2%D9%87%D8%B1%D8%A9%20%D8%AA%D9%8A%D9%85%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-waves-umluj",
+   "name": "تراس فندق ويفز أملج",
+   "area": "ساحل أملج، جنب شاطئ الدقم",
+   "about": "جلسات مفتوحة على أكثر من مستوى قدام البحر الأحمر، ومعها شاي العصر من 5 إلى 7. مكانه داخل فندق، وصفحته ترحب بمن يجي للأكل فقط بدون سكن ولا حجز مسبق للتراس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Waves%20Hotel%20Umluj",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "التراس من 9 صباحًا إلى 2 بعد منتصف الليل حسب صفحة الفندق في ديسمبر 2026"
+  },
+  {
+   "id": "r-shati-duba",
+   "name": "مطعم شاطئ ضباء للمأكولات البحرية",
+   "area": "حي المقيطع، ضباء",
+   "about": "تختار سمكتك وتقول كيف تبيها تنطبخ، ومعها رز بني أو أصفر أو بالشعيرية. جلساته واسعة وفيه قسم للعوائل، والزوار يذكرون الصيادية وصوص الخل والكمون.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%B6%D8%A8%D8%A7%D8%A1%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من أبريل 2025، فتأكد أنه يعمل."
+  },
+  {
+   "id": "r-farm-disah",
+   "name": "مزرعة وادي الديسة",
+   "area": "وادي الديسة",
+   "about": "مزرعة في الديسة تستقبل الزوار بالحجز، وطلعة وادي غمرة منها معها قهوة سعودية وتمر. وفيها جلسة نجوم بالليل بالقهوة، أما الغداء والعشاء فكانا موقوفين في صفحة الحجز وقت قراءتها، فخذ أكلك معك.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Wadi%20Al%20Disah%20Farm",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "بالحجز المسبق فقط، واسأل عن الوجبات قبل الطريق"
+  },
+  {
+   "id": "r-nour-bakehouse",
+   "name": "نور كافيه",
+   "area": "وسط أملج",
+   "about": "مخبز ومقهى بسقف من القصب وجدران خضراء هادية، وفوق دور ثاني فيه آلة كاتبة وتلفون قديم. على الجدران صور فاتن حمامة وأحمد زكي وعمرو دياب، وأسعاره أخف من مقاهي جدة والرياض حسب من كتبت عنه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%88%D8%B1%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Nour%20BakeHouse%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-8cups-duba",
+   "name": "8 أكواب",
+   "area": "ضباء",
+   "about": "مقهى ينصح به رحالة كتب عن ضباء، خصوصًا إذا وصلت ومقاهي المرسى مقفلة. وقفة قهوة مناسبة قبل المشي في البلدة القديمة أو بعده.",
+   "map": "https://www.google.com/maps/search/?api=1&query=8%20Cups%20Cafe%20%D8%B6%D8%A8%D8%A7%D8%A1",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "آخر ما قرأناه عنه من أبريل 2025، فتأكد أنه يعمل."
+  },
+  {
+   "id": "r-bariya",
+   "name": "برية",
+   "area": "منتجع سيكس سينسز الكثبان الجنوبية، البحر الأحمر",
+   "about": "مطعم فطور وغداء وسط الكثبان، ومعنى اسمه البر. الخبز بإكليل الجبل يطلع حار مع دقة سعودية وحمص بالتمر والهريسة، وعندهم كمبوتشا يخمّرونها بأنفسهم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Bariya%20Six%20Senses%20Southern%20Dunes",
+   "page": "https://tabuk.naifalduraywish.com/eat.html",
+   "note": "داخل منتجع، ولم نجد نصًا يقول إنه يستقبل غير النزلاء، فاتصل قبل الطريق"
+  },
+  {
+   "id": "r-mina-umluj",
+   "name": "مطعم أسماك المينا أملج",
+   "area": "أملج",
+   "about": "مطعم سمك تطبخ فيه الطلبات عند طلبها، وأشهر ما عنده الصيادية وطاجن الجمبري. الزوار راضون عن طزاجة السمك والكمية، وبعضهم يشوف السعر عالي والجلسات تحتاج تطوير.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%A7%D9%84%D9%85%D9%8A%D9%86%D8%A7%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-suera-umluj",
+   "name": "كافيه سويرا",
+   "area": "أملج",
+   "about": "مقهى يطل على البحر وعنده جلسات في الهواء، ويصلح لفطور هادي قبل رحلة الجزر. اللي جربوه يمدحون المشروبات والجلسة، ويذكرون أن الخدمة بطيئة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B3%D9%88%D9%8A%D8%B1%D8%A7%20%D8%A3%D9%85%D9%84%D8%AC",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "r-corniche-wajh",
+   "name": "كافيه الكورنيش",
+   "area": "كورنيش الوجه",
+   "about": "قهوة وإسبريسو وشاي قدام شاطئ الوجه مباشرة. المنظر هو سبب الزيارة، وأحد الزوار كتب أن البحر جميل والقهوة أغلى من اللازم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Corniche%20%D8%A7%D9%84%D9%88%D8%AC%D9%87",
+   "page": "https://tabuk.naifalduraywish.com/eat.html"
+  }
+ ]
+}
